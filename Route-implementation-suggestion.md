@@ -99,7 +99,7 @@ Fortunately, swagger specification has [operationId](https://swagger.io/docs/spe
 
 If **operationId** is not set then route path will be used to guess action name by following rules:
 
-+ lower case of HTTP verb will be taken as action prefix (ex. **get**, *post**, *delete**)
++ lower case of HTTP verb will be taken as action prefix (ex. **get**, **post**, **delete**)
 + all path parameters (like **{id}**) will be removed from URL, result string will be StudlyCased and prefixed with HTTP verb
 
 for example:
