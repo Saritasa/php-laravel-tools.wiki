@@ -86,4 +86,4 @@ $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.de
 
 ## Next step
 
-How controller, action and route name [[suggested >>>|Route-implementation-suggestion]]
+How controller, action and route [[name guessed >>>|Route-implementation-suggestion]]
