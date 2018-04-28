@@ -2,14 +2,23 @@
 We have models and now we can start manipulating them. We need to define [routes](https://laravel.com/docs/5.6/routing) that will reflect our API specification structure. Previously we're analyzed swagger specification and defines same routes in **routes/api.php** file. Each route should have  ***path***, ***Controller***, ***action*** and ***route name*** (optionally) and looks like following string:
 
 ```php
-    // Dingo API router way:
-    $api->get('/users', UsersApiController::class . '@index')->name('users.index');
+// Dingo API router way:
+$api->get('/users', UsersApiController::class . '@index')->name('users.index');
 
-    // Saritasa ApiResources[*] registrar way:
-    $registrar->get('/users', UsersApiController::class, 'index', 'users.index');
+// Api Resource Registrar[*] way:
+$registrar->get('/users', UsersApiController::class, 'index', 'users.index');
 ```
-[*] - [ApiResourceRegistrar](https://github.com/Saritasa/php-laravel-controllers/blob/master/src/Api/ApiResourceRegistrar.php) from [Saritasa/php-laravel-controllers](https://github.com/Saritasa/php-laravel-controllers) package
-* **Path** we can take from swagger specification
-* **Controller** should exist and should handle resource-specific requests, for example **User** rescource
-* **action** is the name of method in controller
-* **route name** is unique router identifier by which we can retrieve route information
+
+> [*] - [ApiResourceRegistrar](https://github.com/Saritasa/php-laravel-controllers/blob/master/src/Api/ApiResourceRegistrar.php) from [Saritasa/php-laravel-controllers](https://github.com/Saritasa/php-laravel-controllers) package
+
+We can define API routes with not existing controllers and methods and them create it or we can firstly create controllers and then write API routes and point to it's methods.
+
+One disadvantage is that we need to define each route manually, even when it is common RESTful resources routes.
+
+With our package we can scaffold all API routes by one console command:
+
+```bash
+$ php artisan make:api_routes
+```
+and all routes will be declared with suggested controllers, actions and routes names!
+> See UnitTest routes example ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.php], [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php)) from test swagger specification ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.yaml], [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.yaml))
