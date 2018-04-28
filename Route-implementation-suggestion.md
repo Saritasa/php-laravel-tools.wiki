@@ -75,7 +75,7 @@ For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controll
 ],
 ```
 
-This config successfully covers all CRUD methods and we can define own method for all resources, for example **'{{resourceName}}/count'** that should call **count()** method in [[guessed controller|Route-implementation-suggestion#Controller-name-guessing]].
+This config successfully covers all CRUD methods and we can define own method for all resources, for example **'{{resourceName}}/count'** that should call **count()** method in [[guessed controller|Route-implementation-suggestion#controller-name-guessing]].
 
 ## Controller name guessing
 
