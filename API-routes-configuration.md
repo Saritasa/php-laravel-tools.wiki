@@ -59,3 +59,20 @@ It is possible with the following laravel-tools package configuration:
     'AuthToken' => 'jwt.auth',
 ],
 ```
+
+## Routes and routes block descriptions
+
+In our example we have pets-related routes placed together with ***Pets routes*** header. It is possible with declared [tag](https://swagger.io/docs/specification/2-0/grouping-operations-with-tags/) in each operation.
+
+Also, each route prepended with description, that is taken from operation. We take **summary** from operation or **description**, when summary is empty. It allows to build clear and described routes like the following, so, please, keep your swagger specification up-to-date and well-described:
+
+```php
+//////////////////
+// Pets routes. //
+//////////////////
+
+// Creates a new pet in the store.  Duplicates are allowed
+$api->post('/pets', PetsApiController::class . '@store')->name('pets.store');
+// Deletes a single pet based on the ID supplied
+$api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.destroy');
+```
