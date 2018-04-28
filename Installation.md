@@ -10,17 +10,16 @@ or 5.5+ with [package discovery](https://laravel.com/docs/5.5/packages#package-d
 add the LaravelToolsServiceProvider in ``AppServiceProvider.php``:
 
 ```php
-    public function register()
-    {
-        if ($this->app->environment() === 'local') {
-            // If we are in local environment, enable some developer's tools
-            ...
-            $this->app->register(LaravelToolsServiceProvider::class);
-            ...
-        }
+public function register()
+{
+    if ($this->app->environment() === 'local') {
+        // If we are in local environment, enable some developer's tools
+        ...
+        $this->app->register(LaravelToolsServiceProvider::class);
+        ...
     }
+}
 ```
-
 
 ***
 
