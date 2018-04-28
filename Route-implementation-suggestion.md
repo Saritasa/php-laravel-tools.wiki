@@ -40,7 +40,7 @@ Here we defined two known routes:
 + **DELETE:/auth** that should be handled by **AuthApiController**, **logout()** method and roue should have name **'auth.logout'**
 
 
-For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controllers#restful-resource-controllers) requests we can configure **known routes** with resource name placeholder (:gear:):
+For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controllers#restful-resource-controllers) requests for different resources we can configure **known routes** with resource name placeholder (:gear:):
 
 ```php
 'known_routes' => [
