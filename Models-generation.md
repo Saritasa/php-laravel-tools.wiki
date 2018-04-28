@@ -28,14 +28,19 @@ Configuration is well documented and we'll do not spend time to explain each par
 return [
     '*' => [
         ...
-        'parent' => \Illuminate\Database\Eloquent\Model::class, // <- Parent class for generated models
+        // Parent class for generated models
+        'parent' => \Illuminate\Database\Eloquent\Model::class,
         ...
-        'snake_attributes' => false, // <- to generate model methods with camelCased names
+        // Generate model methods with camelCased names
+        'snake_attributes' => false,
         ...
-        'with_property_constants' => true, // <- to generate constants with attribute names
+        // Generate constants with attribute names
+        'with_property_constants' => true,
         ...
     ]
 ];
 ```
 
 > See [constants advantages](constants-with-attribute-names-advantages) with explanation why we ~~should~~ can use constants with attribute names
+
+## Usage
