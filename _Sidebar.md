@@ -2,4 +2,4 @@
 * **[[About|About]]**
 * **[[Installation|Installation]]**
 * **[[Configuration|Configuration]]**
-* **[[Generating models|Generating-models]]**
+* **[[Models generation|Models-generating]]**
