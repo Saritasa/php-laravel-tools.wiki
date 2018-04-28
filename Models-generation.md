@@ -51,4 +51,4 @@ $ php artisan code:models
 
 ## Next step
 
-Cool, right? Now, when all our models are ready let's start working on interaction with user during [[API routes >>>|API-routes]]
+Cool, right? Now, when all our models are ready, let's start working on interaction with user during [[API routes >>>|API-routes]]
