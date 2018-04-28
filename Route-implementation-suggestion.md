@@ -7,11 +7,11 @@ $api->get('/pets/{id}', PetsApiController::class . '@show')->name('pets.show');
 $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.destroy');
 ```
 
-They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about '_**implementation guession**_' - package **suggest**, how each route can be implemented and generates routes definition based on this suggestion.
+They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about '_**implementation guessing**_' - package **suggest**, how each route can be implemented and generates routes definition based on this suggestions.
 
 ## Known routes definition
 
-Sometimes we do not need guessing when we exactly know which controller, action and route name should be used, for example for [predefined authentication controllers](https://github.com/Saritasa/php-laravel-controllers/tree/master/src/Api). 
+Sometimes we do not need guessing when we exactly know which controller, action and/or route name should be used, for example for [predefined authentication controllers](https://github.com/Saritasa/php-laravel-controllers/tree/master/src/Api). 
 
 We can configure **known routes** details in package config (:gear:):
 
@@ -34,13 +34,13 @@ We can configure **known routes** details in package config (:gear:):
 ],
 ```
 
-Here we defined two known routes:
+Here we defined two **known routes**:
 
 + **POST:/auth** that should be handled by **AuthApiController**, **login()** method and roue should have name **'login'**
 + **DELETE:/auth** that should be handled by **AuthApiController**, **logout()** method and roue should have name **'auth.logout'**
 
 
-For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controllers#restful-resource-controllers) requests for different resources we can configure **known routes** with resource name placeholder (:gear:):
+For dynamic routes matching such as [RESTful](https://laravel.com/docs/controllers#restful-resource-controllers) requests for different resources we can configure **known routes** with resource name placeholder (:gear:):
 
 ```php
 'known_routes' => [
@@ -75,11 +75,11 @@ For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controll
 ],
 ```
 
-This config successfully covers all CRUD methods and we can define own method for all resources, for example **'{{resourceName}}/count'** that should call **count()** method in [[guessed controller|Route-implementation-suggestion#controller-name-guessing]].
+This config successfully covers all CRUD methods and we can define own method for all resources, for example **'{{resourceName}}/count'** URL, that should call **count()** method in [[guessed controller|Route-implementation-suggestion#controller-name-guessing]].
 
 ## Controller name guessing
 
-If route declared in **known routes** configuration and controller name in this route defined, then this controller name will be used, else it will be guessed.
+If route is declared in **known routes** configuration and controller name in this route is defined, then this controller name will be used, or it will be guessed.
 
 Did you remember swagger operation **tags**, discussed in [[previous step|API-routes-configuration#routes-and-routes-block-descriptions]]?
 
@@ -93,9 +93,9 @@ If operation tag is empty, then first part of operation path will be taken, plur
 
 ## Action name guessing
 
-Again, just like with controllers, if action name in **known routes** for route path is defined, then it will be used,else it will be guessed.
+Again, just like with controllers, if action name in **known routes** for route path is defined, then it will be used, or it will be guessed.
 
-Fortunately, swagger specification has [operationId](https://swagger.io/docs/specification/2-0/paths-and-operations/#operationid) config that can be used as action name.
+Fortunately, swagger specification has [operationId](https://swagger.io/docs/specification/2-0/paths-and-operations/#operationid) config, that can be used as action name.
 
 If **operationId** is not set then route path will be used to guess action name by following rules:
 
@@ -124,7 +124,7 @@ _**GET**:/users/{id}/orders/{orderId}_ => _**getUserOrders()**_ :exclamation:
 
 ## Route name guessing
 
-If route name in **known routes** for route path is defined, then it will be used,else it will be guessed.
+If route name in **known routes** for route path is defined, then it will be used,or it will be guessed.
 
 Route name is generated from resource name and [[action name|Route-implementation-suggestion#action-name-guessing]] by following pattern: '{resourceName}.{actionName}'.
 
