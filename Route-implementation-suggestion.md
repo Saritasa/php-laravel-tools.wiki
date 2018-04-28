@@ -15,7 +15,7 @@ Did you remember swagger operation **tags**, discussed in [[previous step|API-ro
 
 First operation's **tag** intended as **resource name**, handled by this operation, for example **Users** tag as **Users** resource.
 
-We are guess that in our application we have separate resource controller for each resource and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
+We are guess that in our application we have separate resource controller for each resource (according to [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
 
 ```php
 'known_routes' => [
