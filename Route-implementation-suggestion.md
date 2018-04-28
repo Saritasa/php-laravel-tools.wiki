@@ -40,6 +40,8 @@ Here we defined two known routes:
 + **DELETE:/auth** that should be handled by **AuthApiController**, **logout()** method and roue should have name **'auth.logout'**
 
 
+For dynamic routes matchingm such as [RESTful](https://laravel.com/docs/controllers#restful-resource-controllers) requests we can configure **known routes** with resource name placeholder (:gear:):
+
 ```php
 'known_routes' => [
     'GET' => [
@@ -72,6 +74,8 @@ Here we defined two known routes:
     ],
 ],
 ```
+
+This config successfully covers all CRUD methods and we can define own method for all resources, for example **'{{resourceName}}/count'** that should call **count()** method in [[guessed controller|Route-implementation-suggestion#Controller-name-guessing]].
 
 ## Controller name guessing
 
