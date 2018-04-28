@@ -13,6 +13,10 @@ They have controller, action and even route names, but we don't say anything to 
 
 Did you remember swagger operation **tags**, discussed in [[previous step|API-routes-configuration#routes-and-routes-block-descriptions]]?
 
+First operation's **tag** intended as **resource name**, handled by this operation, for example **Users** tag as **Users** resource.
+
+We are guess that in our application we have separate resource controller for each resource and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
+
 ```php
 'known_routes' => [
     'GET' => [
