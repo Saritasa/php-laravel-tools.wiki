@@ -20,4 +20,10 @@ add the LaravelToolsServiceProvider in ``AppServiceProvider.php``:
         }
     }
 ```
-Next steps: [[Configuration|Configuration]]
+
+
+***
+
+## Next step
+
+Let's [[configuration this package >>>|Configuration]]
