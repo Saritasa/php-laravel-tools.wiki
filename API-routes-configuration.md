@@ -8,6 +8,7 @@ How it is possible? All the things is in verbose swagger file and configured pac
 
 Where is compiled swagger file located:
 
+:gear:
 ```php
 'swagger' => [
     'path' => 'Artifacts/API/swagger.yaml',
@@ -16,6 +17,7 @@ Where is compiled swagger file located:
 
 Where is template for API routes file located ([default template](https://github.com/Saritasa/php-laravel-tools/blob/master/src/Templates/ApiRoutesTemplate) used):
 
+:gear:
 ```php
 'api_routes' => [
     'template_file_name' => 'ApiRoutesTemplate',
@@ -24,6 +26,7 @@ Where is template for API routes file located ([default template](https://github
 
 Generated API routes file location:
 
+:gear:
 ```php
 'api_routes' => [
     'result_file_name' => 'routes/api.php',
@@ -32,6 +35,7 @@ Generated API routes file location:
 
 All routes will be wrapped into routes group with the following middlewares:
 
+:gear:
 ```php
 'root_group_middlewares' => [
     'bindings',
@@ -53,6 +57,7 @@ $api->group(['middleware' => ['jwt.auth']], function (Router $api) {
 
 It is possible with the following laravel-tools package configuration:
 
+:gear:
 ```php
 // Route middleware for security schemes
 'security_schemes_middlewares' => [
