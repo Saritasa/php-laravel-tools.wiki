@@ -1,4 +1,15 @@
-Let's look generated routes [example](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php) again:
+Let's look to generated routes [example](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php) again:
+
+```php
+$api->get('/pets', PetsApiController::class . '@index')->name('pets.index');
+$api->post('/pets', PetsApiController::class . '@store')->name('pets.store');
+$api->get('/pets/{id}', PetsApiController::class . '@show')->name('pets.show');
+$api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.destroy');
+```
+
+They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about 'implementation suggestion' - package suggest, how each route can be implemented.
+
+## Controller name suggestion
 
 ```php
 'known_routes' => [
