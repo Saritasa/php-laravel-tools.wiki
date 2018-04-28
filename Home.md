@@ -11,6 +11,6 @@ Each application starts from architect where we plan which data should we store 
 ## So, from which bricks our base application structure consists of?
 
  + **Models**  that are unit of data in application [How to...](Models-generation)
- + **Api Controllers** that are handle user requests [How to...](Api-controllers)
+ + **Api Controllers** that are handle user requests [How to...](Api-Controllers)
  + **Api Routes** that are mapping layer from user request to certain url to specific controller's action [How to...](Api-routes)
- + **FormRequests** that are unit of user request to which we can apply validation rules [How to...](Form-request)
+ + **FormRequests** that are unit of user request to which we can apply validation rules [How to...](Form-Request)
