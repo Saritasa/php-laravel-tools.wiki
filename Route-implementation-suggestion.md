@@ -11,7 +11,28 @@ They have controller, action and even route names, but we don't say anything to 
 
 ## Known routes definition
 
-> // TODO verbose explanation
+Sometimes we do not need guessing when we exactly know which controller, action and route name should be used, for example for [predefined authentication controllers](https://github.com/Saritasa/php-laravel-controllers/tree/master/src/Api). 
+
+We can configure **known routes** details in package config (:gear:):
+
+```php
+'known_routes' => [
+    'POST' => [
+        '/auth' => [
+            'controller' => \App\Http\Controllers\Api\v1\AuthApiController::class,
+            'action' => 'login',
+            'name' => 'login',
+        ],
+    ],
+    'DELETE' => [
+        '/auth' => [
+            'controller' => \App\Http\Controllers\Api\v1\AuthApiController::class,
+            'action' => 'logout',
+           'name' => 'auth.logout',
+        ],
+    ],
+],
+`
 
 ```php
 'known_routes' => [
