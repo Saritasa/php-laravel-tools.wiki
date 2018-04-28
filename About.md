@@ -8,10 +8,10 @@ With this package you can generate few entities:
     To transfer model details between application layers, for example from Form Request to business-logic layer via Controller.
 
     Generated DTO class will contain same attributes as model has so, when you receives some DTO object, you can easy access DTO attribute or event fill your model data from DTO:
-```php 
-$userDto->first_name;
-$userModel->fill($userDto->toArray())
-```
+    ```php
+    $userDto->first_name;
+    $userModel->fill($userDto->toArray())
+    ```
 
 + [Form Request](https://laravel.com/docs/validation#form-request-validation) - to validate model details before they comes to Controller
 
