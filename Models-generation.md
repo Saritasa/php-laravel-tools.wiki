@@ -1,4 +1,6 @@
 ## First step of application building - models
 
+> Models generation is not covered by this package, but to keep all documentation to scaffold our application in one place, instructions to generate models placed here
+
 Let's imagine that firstly we're received Database Schema from your team Architect and we can start working on our application. What is our first step in this case? Yep, we can **start writing [model's](https://laravel.com/docs/eloquent)** that will have the same structure as our tables in database. We need to define model attributes, relations, type casting and etc. But wait, isn't it just a mechanic work? We're just translate structure from database-language to Laravel's language, isn't? 
 Fortunately, there are already few solutions to generate models based on existing database structure and one of them is [reliese/laravel](https://github.com/reliese/laravel)  package that allows us to scaffold models with all details we need to start working with models in our application.
