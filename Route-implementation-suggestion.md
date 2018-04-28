@@ -11,6 +11,8 @@ They have controller, action and even route names, but we don't say anything to 
 
 ## Controller name suggestion
 
+Did you remember swagger operation **tags**, discussed in [[previous step|API-routes-configuration#routes-and-routes-block-descriptions]]?
+
 ```php
 'known_routes' => [
     'GET' => [
