@@ -23,10 +23,6 @@ $ php artisan vendor:publish --tag=reliese-models
 ```
 Configuration is well documented and we'll do not spend time to explain each parameter, but here is basic configuration keys that we need to change:
 ``` php
-<?php
-
-return [
-    '*' => [
         ...
         // Parent class for generated models
         'parent' => \Illuminate\Database\Eloquent\Model::class,
@@ -37,8 +33,6 @@ return [
         // Generate constants with attribute names
         'with_property_constants' => true,
         ...
-    ]
-];
 ```
 
 > See [constants advantages](constants-with-attribute-names-advantages) with explanation why we ~~should~~ can use constants with attribute names
