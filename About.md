@@ -32,7 +32,9 @@ Generated FormRequest for model will contain same attributes as model has with b
 
 **Swagger specification based scaffold files:**
 + [API-routes](https://laravel.com/docs/routing) - URLs to Controller methods (actions) mapping
-// TODO improve short description
+
+> // TODO improve short description
 
 + [API-controllers](https://laravel.com/docs/controllers) - Classes that handles user API requests
-// TODO improve short description
+
+> // TODO improve short description
