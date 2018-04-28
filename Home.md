@@ -20,4 +20,4 @@ Each application starts from architecting where we plan which data should we sto
 
 The result of designing our data is **Database Schema** and the result of our endpoints structure is [**Swagger Specification**](https://swagger.io/specification/). 
 
-Both specification we can use to scaffold our application wit this package. Well, [[let's start >>>|Installation]]
+Both specifications we can use to scaffold our application with this package. Well, [[let's start >>>|Installation]]
