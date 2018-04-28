@@ -47,6 +47,8 @@ To generate models for each table in database:
 $ php artisan code:models
 ```
 
----
+***
 
-Cool, right? Now, when all our models are ready let's start working on interaction with user during [[API routes|API-routes]]
+## Next step
+
+Cool, right? Now, when all our models are ready let's start working on interaction with user during [[API routes >>>|API-routes]]
