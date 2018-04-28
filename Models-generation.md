@@ -7,7 +7,7 @@ One of convenient package to generate models by existing database structure is [
 ## Installation
 
 + Install as dev-dependency because we need this package during development only
-+ Install dev-master version because this package have cool features([1](https://github.com/reliese/laravel/pull/68), [2](https://github.com/reliese/laravel/pull/76), [3](https://github.com/reliese/laravel/pull/74)) that are not published yet
++ Install dev-master version because this package have cool features ([1](https://github.com/reliese/laravel/pull/68), [2](https://github.com/reliese/laravel/pull/76), [3](https://github.com/reliese/laravel/pull/74)) that are not published yet
 ```bash
 $ composer require reliese/laravel:dev-master --dev
 ```
@@ -44,3 +44,18 @@ return [
 > See [constants advantages](constants-with-attribute-names-advantages) with explanation why we ~~should~~ can use constants with attribute names
 
 ## Usage
+Just type
+
+```bash
+$ php artisan code:models --table=users
+```
+
+to generate User model based on **users** table (singular form of table name is used to generate model name)
+
+or 
+
+```bash
+$ php artisan code:models
+```
+
+to generate models for each table in your database
