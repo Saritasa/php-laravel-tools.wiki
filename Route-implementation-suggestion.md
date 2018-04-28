@@ -17,6 +17,10 @@ First operation's **tag** intended as **resource name**, handled by this operati
 
 We are guess that in our application we have separate resource controller for each resource (according to [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
 
+If operation tag is empty, then first part of operation path will be taken, pluralized and guessed as resource name:
+
+'_/**orders**/{id}_' path guessed as _**Orders**_ resource and as _**Orders**ApiController_
+
 ```php
 'known_routes' => [
     'GET' => [
