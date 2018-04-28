@@ -81,7 +81,6 @@ $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.de
 >
 > For example routes _**'/users'**_, _**'/users/{id}'**_, _**'/users/{id}/orders'**_ should be tagged with **Users** as a first tag
 
-
 ***
 
 ## Next step
