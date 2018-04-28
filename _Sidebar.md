@@ -4,7 +4,7 @@
 * **Scaffolding**
     * **[[Models|Models-generation]]**
     * **[[API routes|Api-routes]]**
-        * **[[Deeper to routes generation configuration|API-routes-configuration]]**
+        * **[[Generation configuration|API-routes-configuration]]**
     * **[[API Controllers|API-controllers]]**
     * **[[Form Requests|Form-Requests]]**
     * **[[DTO|DTO]]**
