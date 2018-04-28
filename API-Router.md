@@ -17,3 +17,9 @@ It is possible with the following configuration of routes generators (:gear:):
 // or router group generation for both ApiResourceRegistrar with and without model class bindings
 'group_generator' => ApiRoutesGroupResourceRegistrarGenerator::class,
 ```
+
+***
+
+## Next step
+
+Now, when API routes with suggested and known names generated, we can [[generate API controllers >>>|API-Controllers]]
