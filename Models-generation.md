@@ -2,7 +2,7 @@
 
 > Models generation is not covered by this package, but to keep all documentation to scaffold our application in one place, instructions to generate models placed here
 
-One of convenient package to generate models by existing database structure is [reliese/laravel](https://github.com/reliese/laravel). You can find all installation, configuration and usage instructions on project's page, but here is most common information:
+One of convenient package to generate models by existing database structure is [reliese/laravel](https://github.com/reliese/laravel). You can find all installation, configuration and usage instructions on project's page, here is most common details.
 
 ## Installation
 
