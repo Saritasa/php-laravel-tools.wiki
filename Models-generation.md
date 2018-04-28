@@ -1,6 +1,6 @@
 ## First step of application building - models
 
-> Models generation is not covered by this package, but to keep all documentation to scaffold our application in one place, instructions to generate models placed here
+> :warning: Models generation is not covered by this package, but to keep all documentation to scaffold our application in one place, instructions to generate models placed here
 
 One of convenient package to generate models by existing database structure is [reliese/laravel](https://github.com/reliese/laravel). You can find all installation, configuration and usage instructions on project's page, here is most common details.
 
@@ -21,7 +21,8 @@ Publish config with
 ```bash
 $ php artisan vendor:publish --tag=reliese-models
 ```
-Configuration is well documented and we'll do not spend time to explain each parameter, but here is basic configuration keys that we need to change:
+Configuration is well documented and we'll do not spend time to explain each parameter, but here is basic configuration keys that we need to change (:gear:):
+
 ``` php
     // Parent class for generated models
     'parent' => \Illuminate\Database\Eloquent\Model::class,
