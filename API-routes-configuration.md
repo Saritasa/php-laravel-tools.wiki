@@ -6,36 +6,32 @@ How it is possible? All the things is in verbose swagger file and configured pac
 
 ## Basic configuration
 
-Where is compiled swagger file located:
+Where is compiled swagger file located (:gear:):
 
-:gear:
 ```php
 'swagger' => [
     'path' => 'Artifacts/API/swagger.yaml',
 ],
 ```
 
-Where is template for API routes file located ([default template](https://github.com/Saritasa/php-laravel-tools/blob/master/src/Templates/ApiRoutesTemplate) used):
+Where is template for API routes file located ([default template](https://github.com/Saritasa/php-laravel-tools/blob/master/src/Templates/ApiRoutesTemplate) used) (:gear:):
 
-:gear:
 ```php
 'api_routes' => [
     'template_file_name' => 'ApiRoutesTemplate',
 ],
 ```
 
-Generated API routes file location:
+Generated API routes file location (:gear:):
 
-:gear:
 ```php
 'api_routes' => [
     'result_file_name' => 'routes/api.php',
 ],
 ```
 
-All routes will be wrapped into routes group with the following middlewares:
+All routes will be wrapped into routes group with the following middlewares (:gear:):
 
-:gear:
 ```php
 'root_group_middlewares' => [
     'bindings',
@@ -55,15 +51,16 @@ $api->group(['middleware' => ['jwt.auth']], function (Router $api) {
 >
 > ***AuthToken*** becomes *// Routes under **auth token** security*
 
-It is possible with the following laravel-tools package configuration:
+It is possible with the following laravel-tools package configuration (:gear:):
 
-:gear:
 ```php
 // Route middleware for security schemes
 'security_schemes_middlewares' => [
     'AuthToken' => 'jwt.auth',
 ],
 ```
+
+> :warning: Swagger specification supports more than one security specification per operation, but this package uses **only first**
 
 ## Routes and routes block descriptions
 
