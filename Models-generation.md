@@ -35,13 +35,13 @@ Configuration is well documented and we'll do not spend time to explain each par
 
 ## Usage
 
-To generate **User** model based on **users** table (singular form of table name is used to generate model name):
+To generate **User** model based on **users** table (singular form of table name is used for model name):
 
 ```bash
 $ php artisan code:models --table=users
 ```
 
-To generate models for each table in your database
+To generate models for each table in database:
 
 ```bash
 $ php artisan code:models
