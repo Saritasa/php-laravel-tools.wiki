@@ -34,18 +34,15 @@ Configuration is well documented and we'll do not spend time to explain each par
 > See [constants advantages](Advantages-of-constants-with-attribute-names) with explanation why we ~~should~~ can use constants with attribute names
 
 ## Usage
-Just type
+
+To generate **User** model based on **users** table (singular form of table name is used to generate model name):
 
 ```bash
 $ php artisan code:models --table=users
 ```
 
-to generate User model based on **users** table (singular form of table name is used to generate model name)
-
-or 
+To generate models for each table in your database
 
 ```bash
 $ php artisan code:models
 ```
-
-to generate models for each table in your database
