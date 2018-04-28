@@ -80,3 +80,10 @@ $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.de
 > :exclamation: Swagger supports more than one tag per operation, but this package uses **only first** and uses it not only for routes block description, but as suggested resource name, so, please, place tags in such manner, where most first tag reflects handled by route resource:
 >
 > For example routes _**'/users'**_, _**'/users/{id}'**_, _**'/users/{id}/orders'**_ should be tagged with **Users** as a first tag
+
+
+***
+
+## Next step
+
+How controller, action and route name suggested >>>
