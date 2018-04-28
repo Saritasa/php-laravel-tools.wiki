@@ -7,7 +7,7 @@ $api->get('/pets/{id}', PetsApiController::class . '@show')->name('pets.show');
 $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.destroy');
 ```
 
-They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about 'implementation suggestion' - package suggest, how each route can be implemented.
+They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about '_**implementation suggestion**_' - package **suggest**, how each route can be implemented and generates routes definition based on this suggestion.
 
 ## Controller name suggestion
 
