@@ -15,4 +15,6 @@ In common cases Laravel project is a [REST](http://www.restapitutorial.com/lesso
 
 Each application starts from architecting where we plan which data should we store and which API-endpoints should we support. 
 
-The result of designing our data is **Database Schema** and the result of our endpoints structure is [**Swagger Specification**](https://swagger.io/specification/). Both specification we can use to scaffold our application and 
+The result of designing our data is **Database Schema** and the result of our endpoints structure is [**Swagger Specification**](https://swagger.io/specification/). 
+
+Both specification we can use to scaffold our application wit this package. Well, [[let's start!|Installation]]
