@@ -19,14 +19,14 @@ We can configure **known routes** details in package config (:gear:):
 'known_routes' => [
     'POST' => [
         '/auth' => [
-            'controller' => \App\Http\Controllers\Api\v1\AuthApiController::class,
+            'controller' => AuthApiController::class,
             'action' => 'login',
             'name' => 'login',
         ],
     ],
     'DELETE' => [
         '/auth' => [
-            'controller' => \App\Http\Controllers\Api\v1\AuthApiController::class,
+            'controller' => AuthApiController::class,
             'action' => 'logout',
             'name' => 'auth.logout',
         ],
