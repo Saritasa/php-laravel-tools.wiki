@@ -1,3 +1,5 @@
+Let's look generated routes [example](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php) again:
+
 ```php
 'known_routes' => [
     'GET' => [
