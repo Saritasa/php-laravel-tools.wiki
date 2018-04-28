@@ -3,17 +3,17 @@ In the [[beginning of route registration|API-routes#second-step---defining-of-ap
 It is possible with the following configuration of routes generators (:gear:):
 
 ```php
-// for DingoApi router generation
+// router generation for DingoApi
 'route_generator' => ApiRouteGenerator::class,
-// or for ApiResourceRegistrar router generation
+// or router generation for ApiResourceRegistrar
 'route_generator' => ApiRouteResourceRegistrarGenerator::class,
-// or for ApiResourceRegistrar router with custom model class binding
+// or router generation for ApiResourceRegistrar with custom model class binding
 'route_generator' => ApiRouteModelBindingResourceRegistrarGenerator::class,
 
 // and
 
-// DingoApi router group generation
+// router group generation for DingoApi
 'group_generator' => ApiRoutesGroupGenerator::class,
-// or both ApiResourceRegistrar with and without model bindings generation
+// or router group generation for both ApiResourceRegistrar with and without model class bindings
 'group_generator' => ApiRoutesGroupResourceRegistrarGenerator::class,
 ```
