@@ -15,10 +15,12 @@ We can define API routes with not existing controllers and methods and them crea
 
 One disadvantage is that we need to define each route manually, even when it is common RESTful resources routes.
 
+## Generate API Routes by Swagger
+
 With our package we can scaffold all API routes by one console command:
 
 ```bash
 $ php artisan make:api_routes
 ```
 and all routes will be declared with suggested controllers, actions and routes names!
-> See UnitTest routes example ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.php], [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php)) from test swagger specification ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.yaml], [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.yaml))
+> See UnitTest routes example ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.php), [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php)) from test swagger specification ([1](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.yaml), [2](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.yaml))
