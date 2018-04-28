@@ -2,4 +2,8 @@
 * **[[About|About]]**
 * **[[Installation|Installation]]**
 * **[[Configuration|Configuration]]**
-* **[[Models generation|Models-generation]]**
+* **Scaffolding**
+    * **[[Models|Models-generation]]**
+    * **[[API routes|Api-routes]]**
+    * **[[API Controllers|API-controllers]]**
+    * **[[DTO|DTO]]**
