@@ -26,10 +26,12 @@ $ php artisan make:api_routes
 ```
 and all routes will be declared with suggested controllers, actions and route names.
 
-> See test generated routes example ([minimal](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.php), [extended](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php)) from test swagger specification ([minimal](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.yaml), [extended](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.yaml))
+> :information_source: See test generated routes example ([minimal](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.php), [extended](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php)) from test swagger specification ([minimal](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/minimal.yaml), [extended](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.yaml))
 
 ***
 
 ## Next step
 
-How it's works and how to [[configure routes generation  >>>|API-routes-configuration]]
+How it's works and how to [[configure routes generation >>>|API-routes-configuration]]
+
+Generate [[API Controllers >>>|API-Controllers]]
