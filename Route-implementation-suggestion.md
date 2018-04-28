@@ -28,11 +28,17 @@ We can configure **known routes** details in package config (:gear:):
         '/auth' => [
             'controller' => \App\Http\Controllers\Api\v1\AuthApiController::class,
             'action' => 'logout',
-           'name' => 'auth.logout',
+            'name' => 'auth.logout',
         ],
     ],
 ],
-`
+```
+
+Here we defined two known routes:
+
++ **POST:/auth** that should be handled by **AuthApiController**, **login()** method and roue should have name **'login'**
++ **DELETE:/auth** that should be handled by **AuthApiController**, **logout()** method and roue should have name **'auth.logout'**
+
 
 ```php
 'known_routes' => [
