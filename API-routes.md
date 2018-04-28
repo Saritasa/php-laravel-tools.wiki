@@ -17,6 +17,8 @@ One disadvantage is that we need to define each route manually, even when it is 
 
 ## Generate API Routes by Swagger
 
+> :warning: Currently we use [WakeOnWeb/swagger](https://github.com/WakeOnWeb/swagger) that now can read only **Swagger v2.0** specification, keep it in mind
+
 With our package we can scaffold all API routes by one console command:
 
 ```bash
