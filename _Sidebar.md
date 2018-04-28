@@ -1,5 +1,4 @@
-* **[[Home|]]**
-* **[[About|About]]**
+### **[[Home|]]**
 * **[[Installation|Installation]]**
 * **[[Configuration|Configuration]]**
 * **Scaffolding**
@@ -8,3 +7,8 @@
     * **[[API Controllers|API-controllers]]**
     * **[[Form Requests|Form-Requests]]**
     * **[[DTO|DTO]]**
+
+### Misc:
+
+* **[[About|About]]**
+* **[[Constants advantages|Advantages-of-constants-with-attribute-names]]**
