@@ -12,6 +12,30 @@ One of convenient package to generate models by existing database structure is [
 $ composer require reliese/laravel:dev-master --dev
 ```
 
+For Laravel 5.5+ package auto discovery is configured. See [instructions](https://github.com/reliese/laravel#configuration-for-local-environment-only) how to register service provider if you have Laravel 5.4 version or below
+
 ## Configuration
 
-For Laravel 5.5+ package auto discovery is configured. See [instructions](https://github.com/reliese/laravel#configuration-for-local-environment-only) how to register service provider if you have Laravel 5.4 version or below 
+Publish config with
+
+```bash
+$ php artisan vendor:publish --tag=reliese-models
+```
+Configuration is well documented and we'll do not spend time to explain each parameter, but here is basic configuration keys that we need to change:
+``` php
+<?php
+
+return [
+    '*' => [
+        ...
+        'parent' => \Illuminate\Database\Eloquent\Model::class, // <- Parent class for generated models
+        ...
+        'snake_attributes' => false, // <- to generate model methods with camelCased names
+        ...
+        'with_property_constants' => true, // <- to generate constants with attribute names
+        ...
+    ]
+];
+```
+
+> See [constants advantages](constants-with-attribute-names-advantages) with explanation why we ~~should~~ can use constants with attribute names
