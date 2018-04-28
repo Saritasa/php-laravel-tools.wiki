@@ -1,5 +1,5 @@
 
-Install the ```saritasa/laravel-tools``` package as dev dependency:
+Install the [saritasa/laravel-tools](https://github.com/Saritasa/php-laravel-tools) package as **dev** dependency:
 
 ```bash
 $ composer require saritasa/laravel-tools --dev
