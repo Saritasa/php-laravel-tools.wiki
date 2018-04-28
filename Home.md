@@ -12,6 +12,6 @@ Each application starts from architect where we plan which data should we store 
 
  + **Models**  that are unit of data in application
  + **Api Controllers** that are handle user requests
- + **Api Routes** that are mapping layer from user request to certain url to specific controller's action
+ + **Api Routes** that are url-requests to controller actions conductor
  + **FormRequests** that are unit of user request to which we can apply validation rules
- + **DTO** that is used to transfer data between [application layers](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture)
+ + **DTO** that are used to transfer data between [application layers](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture)
