@@ -4,7 +4,7 @@
 
 In common cases Laravel project is a [REST](http://www.restapitutorial.com/lessons/httpmethods.html)-like application with some set of models that are managed by some user requests to certain urls, handled by API controlelrs.
 
-## So, from which bricks our base application structure consists of?
+## Base application structure bricks
 
  + **Models**  that are unit of data in application
  + **Api Controllers** that are handle user requests
