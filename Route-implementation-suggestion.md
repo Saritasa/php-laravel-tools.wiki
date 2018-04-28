@@ -129,3 +129,9 @@ If route name in **known routes** for route path is defined, then it will be use
 Route name is generated from resource name and [[action name|Route-implementation-suggestion#action-name-guessing]] by following pattern: '{resourceName}.{actionName}'.
 
 For example for path _**GET:/users/{id}/orders/{orderId}**_ route name _**'users.getUsersOrders'**_ will be guessed
+
+***
+
+## Next step
+
+Last route-generation related thing, [[configuring router >>>|API-Router]]
