@@ -2,5 +2,16 @@
 
 > Models generation is not covered by this package, but to keep all documentation to scaffold our application in one place, instructions to generate models placed here
 
-Let's imagine that firstly we're received Database Schema from your team Architect and we can start working on our application. What is our first step in this case? Yep, we can **start writing [model's](https://laravel.com/docs/eloquent)** that will have the same structure as our tables in database. We need to define model attributes, relations, type casting and etc. But wait, isn't it just a mechanic work? We're just translate structure from database-language to Laravel's language, isn't? 
-Fortunately, there are already few solutions to generate models based on existing database structure and one of them is [reliese/laravel](https://github.com/reliese/laravel)  package that allows us to scaffold models with all details we need to start working with models in our application.
+One of convenient package to generate models by existing database structure is [reliese/laravel](https://github.com/reliese/laravel). You can find all installation, configuration and usage instructions on project's page, but here is most common information:
+
+## Installation
+
++ Install as dev-dependency because we need this package during development only
++ Install dev-master version because this package have cool features([1](https://github.com/reliese/laravel/pull/68), [2](https://github.com/reliese/laravel/pull/76), [3](https://github.com/reliese/laravel/pull/74)) that are not published yet
+```bash
+$ composer require reliese/laravel:dev-master --dev
+```
+
+## Configuration
+
+For Laravel 5.5+ package auto discovery is configured. See [instructions](https://github.com/reliese/laravel#configuration-for-local-environment-only) how to register service provider if you have Laravel 5.4 version or below 
