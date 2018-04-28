@@ -1,5 +1,6 @@
 # Laravel-tool scaffold package
-> ### [Machines should work, people should think](https://www.youtube.com/watch?v=PyBNR8ThrNQ)
+> **"Machines should work, people should think"**, -
+> [IBM Pollyanna Principle](https://www.youtube.com/watch?v=PyBNR8ThrNQ)
 
 In common cases Laravel project is a [REST](http://www.restapitutorial.com/lessons/httpmethods.html)-like application, that have [resource controllers](https://laravel.com/docs/controllers#resource-controllers). These resources is a just some **Model** classes. When you creates your application from scratch these **Controllers** have basic behavior - they can return list of models, details about specific model, they can store new, update and destroy existing models, so, you should define such actions for each controller that handles your resources (models). Also we need to define **API routes** that conduct us to this controller actions and users can perform requests to our application.
 In future, when our application grows, we add some additional logic to validate user input, that can be performed on **Request**-level according to some [validation rules](https://laravel.com/docs/validation)
