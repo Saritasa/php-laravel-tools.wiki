@@ -3,7 +3,7 @@ Laravel-tools is the package that is used to scaffold most common base Laravel a
 With this package you can generate few entities:
 
 **Model (database table structure) based scaffold files:**
-## DTO class [[:bookmark:]|[Wikipedia]](https://en.wikipedia.org/wiki/Data_transfer_object)
+## DTO class [about](https://en.wikipedia.org/wiki/Data_transfer_object)
 
     To transfer model details between application layers, for example from Form Request to business-logic layer via Controller. Generated DTO for each model will extend [DTO class](https://github.com/Saritasa/php-common#dto) from Saritasa's package.
 
