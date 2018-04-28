@@ -64,7 +64,7 @@ It is possible with the following laravel-tools package configuration (:gear:):
 
 ## Routes and routes block descriptions
 
-In our example we have pets-related routes placed together with ***Pets routes*** header. It is possible with declared [tag](https://swagger.io/docs/specification/2-0/grouping-operations-with-tags/) in each operation.
+In our example we have pets-related routes placed together with _**Pets routes**_ header. It is possible with declared [tag](https://swagger.io/docs/specification/2-0/grouping-operations-with-tags/) in each operation.
 
 Also, each route prepended with description, that is taken from operation. We take **summary** from operation or **description**, when summary is empty. It allows to build clear and described routes like the following, so, please, keep your swagger specification up-to-date and well-described:
 
@@ -81,4 +81,4 @@ $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.de
 
 > :exclamation: Swagger supports more than one tag per operation, but this package uses **only first** and uses it not only for routes block description, but as suggested resource name, so, please, place tags in such manner, where most first tag reflects handled by route resource:
 >
-> For example routes ***'/users'***, ***'/users/{id}'***, ***'/users/{id}/orders'*** should be tagged with **Users** as a first tag
+> For example routes _**'/users'**_, _**'/users/{id}'**_, _**'/users/{id}/orders'**_ should be tagged with **Users** as a first tag
