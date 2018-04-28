@@ -32,7 +32,7 @@ Configuration is well documented and we'll do not spend time to explain each par
     'with_property_constants' => true,
 ```
 
-> See [[constants advantages|Advantages-of-constants-with-attribute-names]] with explanation why we ~~should~~ can use constants with attribute names
+> :information_source: See [[constants advantages|Advantages-of-constants-with-attribute-names]] with explanation why we ~~should~~ can use constants with attribute names
 
 ## Usage
 
