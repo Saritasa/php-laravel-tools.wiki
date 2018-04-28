@@ -9,31 +9,9 @@ $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.de
 
 They have controller, action and even route names, but we don't say anything to package about our controllers and controller methods. How did it know? It's all about '_**implementation guession**_' - package **suggest**, how each route can be implemented and generates routes definition based on this suggestion.
 
-## Controller name suggestion
-
-If rote declared in known routes configuration and controller name in this route defined, then this contoller name will be used, else it will be guessed.
-
-Did you remember swagger operation **tags**, discussed in [[previous step|API-routes-configuration#routes-and-routes-block-descriptions]]?
-
-First operation's **tag** intended as **resource name**, handled by this operation, for example **Users** tag as **Users** resource.
-
-We are guess that in our application we have separate resource controller for each resource (according to [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
-
-If operation tag is empty, then first part of operation path will be taken, pluralized and guessed as resource name:
-
-'_/**orders**/{id}_' path guessed as _**Orders**_ resource and as _**Orders**ApiController_
-
-## Action name suggestion
-
-Again, just like with controllers, if action name in known routes for route path is defined, then it will be used,else it will be guessed.
-
-Fortunately, swagger specification has [operationId](https://swagger.io/docs/specification/2-0/paths-and-operations/#operationid) config that can be used as action name.
-
-If **operationId** is not set then route path will be used to generate action name by following rules:
-
-+ lower case of HTTP verb will be taken as action prefix (ex. **get**, *post**, *delete**)
-+ 
 ## Known routes definition
+
+> // TODO verbose explanation
 
 ```php
 'known_routes' => [
@@ -67,3 +45,46 @@ If **operationId** is not set then route path will be used to generate action na
     ],
 ],
 ```
+
+## Controller name suggestion
+
+If route declared in **known routes** configuration and controller name in this route defined, then this controller name will be used, else it will be guessed.
+
+Did you remember swagger operation **tags**, discussed in [[previous step|API-routes-configuration#routes-and-routes-block-descriptions]]?
+
+First operation's **tag** intended as **resource name**, handled by this operation, for example **Users** tag as **Users** resource.
+
+We are guess that in our application we have separate resource controller for each resource (according to [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) and we can suggest, that _**Users**_ resource will be covered by _**Users**ApiController_
+
+If operation tag is empty, then first part of operation path will be taken, pluralized and guessed as resource name:
+
+'_/**orders**/{id}_' path guessed as _**Orders**_ resource and as _**Orders**ApiController_
+
+## Action name suggestion
+
+Again, just like with controllers, if action name in **known routes** for route path is defined, then it will be used,else it will be guessed.
+
+Fortunately, swagger specification has [operationId](https://swagger.io/docs/specification/2-0/paths-and-operations/#operationid) config that can be used as action name.
+
+If **operationId** is not set then route path will be used to guess action name by following rules:
+
++ lower case of HTTP verb will be taken as action prefix (ex. **get**, *post**, *delete**)
++ all path parameters (like **{id}**) will be removed from URL, result string will be StudlyCased and prefixed with HTTP verb
+
+for example:
+
+_**GET**:/users_ => _**getUsers()**_
+
+_**POST**:/users_ => _**postUsers()**_
+
+_**GET**:/users/{id}_ => _**getUser()**_
+
+_**PUT**:/users/{id}_ => _**putUser()**_
+
+_**DELETE**:/users/{id}_ => _**deleteUser()**_
+
+_**GET**:/users/{id}/orders_ => _**getUserOrders()**_ :exclamation:
+
+_**GET**:/users/{id}/orders/{orderId}_ => _**getUserOrders()**_ :exclamation:
+
+> :exclamation: Please see two last examples, they have same action name because now only first part of path is recognized as single resource form (_**GET**:/users_ is recognized as _**getUsers()**_ and _**GET**:/user/{id}_ is recognized as _**getUser()**_, but rest part of route is not recognized)
