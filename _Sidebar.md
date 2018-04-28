@@ -5,7 +5,7 @@
     * **[[Models|Models-generation]]**
     * **[[API routes|Api-routes]]**
         * **[[Configuration|API-routes-configuration]]**
-        * **[[Names suggestion|API-routes-configuration]]***
+        * **[[Names suggestion|Route-implementation-suggestion]]**
     * **[[API Controllers|API-controllers]]**
     * **[[Form Requests|Form-Requests]]**
     * **[[DTO|DTO]]**
