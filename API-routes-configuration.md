@@ -19,8 +19,25 @@ Where is template for API routes file located ([default template](https://github
 ```php
 'api_routes' => [
     'template_file_name' => 'ApiRoutesTemplate',
-]
+],
 ```
+
+Generated API routes file location:
+
+```php
+'api_routes' => [
+    'result_file_name' => 'routes/api.php',
+],
+```
+
+All routes will be wrapped into routes group with the following middlewares:
+
+```php
+'root_group_middlewares' => [
+    'bindings',
+],
+```
+
 ## Security routes with middleware
 
 Our swagger file has **AuthToken** [security definition](https://swagger.io/docs/specification/2-0/authentication/) and all routes with this security was wrapped into following group:
