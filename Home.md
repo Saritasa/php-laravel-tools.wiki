@@ -6,11 +6,11 @@ In common cases Laravel project is a [REST](http://www.restapitutorial.com/lesso
 
 ## Application bricks
 
- + **Models**  that are unit of data in application
- + **Api Controllers** that are handle user requests
- + **Api Routes** that are url-requests to controller actions conductor
- + **FormRequests** that are unit of user request to which we can apply validation rules
- + **DTO** that are used to transfer data between [application layers](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture)
+ + **Models**, unit of data in application
+ + **Api Controllers**, handle user requests
+ + **Api Routes**, url-requests to controller actions conductor
+ + **FormRequests**, unit of user request with details, to which we can apply validation rules
+ + **DTO**, used to transfer data between [application layers](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture)
 
 
 Each application starts from architecting where we plan which data should we store and which API-endpoints should we support. 
