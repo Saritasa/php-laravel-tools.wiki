@@ -9,18 +9,18 @@ To transfer model details between application layers, for example from Form Requ
 
 Generated DTO class will contain same attributes as model has, so, when you receives some DTO object, you can easy access DTO attribute or event fill your model data from DTO:
 
-    ```php
+```php
     $userDto->first_name;
     $userModel->fill($userDto->toArray())
-    ```
+```
 
- ## [Form Request](https://laravel.com/docs/validation#form-request-validation)
+ ## Form Request
 
-    To validate model details before they comes to Controller.
+To validate model details before they comes to Controller.
 
-    Generated FormRequest for model will contain same attributes as model has with basic validation rules that we can get from database table structure that stores our models, such as type, max length and foreign key constraints:
+Generated FormRequest for model will contain same attributes as model has with basic validation rules that we can get from database table structure that stores our models, such as type, max length and foreign key constraints:
 
-    ```php
+```php
     ...
     'user_id' => 'required|exists:users,id|integer',
     'status_id' => 'nullable|exists:bid_statuses,id|integer',
@@ -28,7 +28,7 @@ Generated DTO class will contain same attributes as model has, so, when you rece
     'days_count' => 'required|integer',
     'proposal_attachment' => 'nullable|string|max:255',
     ...
-    ```
+```
 
 **Swagger specification based scaffold files:**
 + [API-routes](https://laravel.com/docs/routing) - URLs to Controller methods (actions) mapping
