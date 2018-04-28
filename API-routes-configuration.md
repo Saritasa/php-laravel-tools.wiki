@@ -2,8 +2,25 @@
 
 As you see in generated routes [example](https://github.com/Saritasa/php-laravel-tools/blob/master/tests/swagger/secureReach.php), each route has description, each block of routes has header and secure routes wrapped into routes group with security middleware. 
 
-How it is possible? All the things is in verbose swagger file and configured package
+How it is possible? All the things is in verbose swagger file and configured package.
 
+## Basic configuration
+
+Where is compiled swagger file located:
+
+```php
+'swagger' => [
+    'path' => 'Artifacts/API/swagger.yaml',
+],
+```
+
+Where is template for API routes file located ([default template](https://github.com/Saritasa/php-laravel-tools/blob/master/src/Templates/ApiRoutesTemplate) used):
+
+```php
+'api_routes' => [
+    'template_file_name' => 'ApiRoutesTemplate',
+]
+```
 ## Security routes with middleware
 
 Our swagger file has **AuthToken** [security definition](https://swagger.io/docs/specification/2-0/authentication/) and all routes with this security was wrapped into following group:
