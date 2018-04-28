@@ -46,7 +46,7 @@ They have controller, action and even route names, but we don't say anything to 
 ],
 ```
 
-## Controller name suggestion
+## Controller name guessing
 
 If route declared in **known routes** configuration and controller name in this route defined, then this controller name will be used, else it will be guessed.
 
@@ -60,7 +60,7 @@ If operation tag is empty, then first part of operation path will be taken, plur
 
 '_/**orders**/{id}_' path guessed as _**Orders**_ resource and as _**Orders**ApiController_
 
-## Action name suggestion
+## Action name guessing
 
 Again, just like with controllers, if action name in **known routes** for route path is defined, then it will be used,else it will be guessed.
 
@@ -83,8 +83,17 @@ _**PUT**:/users/{id}_ => _**putUser()**_
 
 _**DELETE**:/users/{id}_ => _**deleteUser()**_
 
+_**GET**:/users/roles/{type}/permissions/{subtype}_ => _**getUsersRolesPermissions()**_
+
 _**GET**:/users/{id}/orders_ => _**getUserOrders()**_ :exclamation:
 
 _**GET**:/users/{id}/orders/{orderId}_ => _**getUserOrders()**_ :exclamation:
 
 > :exclamation: Please see two last examples, they have same action name because now only first part of path is recognized as single resource form (_**GET**:/users_ is recognized as _**getUsers()**_ and _**GET**:/user/{id}_ is recognized as _**getUser()**_, but rest part of route is not recognized)
+
+## Route name guessing
+
+If route name in **known routes** for route path is defined, then it will be used,else it will be guessed.
+
+Route name is generated from resource name and action name by following pattern: '{resourceName}.{actionName}',
+ for example for path _**GET:/users/{id}/orders/{orderId}*_ route name _**'users.getUsersOrders'**_ will be guessed
