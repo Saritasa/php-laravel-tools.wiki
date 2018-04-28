@@ -95,5 +95,6 @@ _**GET**:/users/{id}/orders/{orderId}_ => _**getUserOrders()**_ :exclamation:
 
 If route name in **known routes** for route path is defined, then it will be used,else it will be guessed.
 
-Route name is generated from resource name and action name by following pattern: '{resourceName}.{actionName}',
- for example for path _**GET:/users/{id}/orders/{orderId}*_ route name _**'users.getUsersOrders'**_ will be guessed
+Route name is generated from resource name and action name by following pattern: '{resourceName}.{actionName}'.
+
+For example for path _**GET:/users/{id}/orders/{orderId}**_ route name _**'users.getUsersOrders'**_ will be guessed
