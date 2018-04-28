@@ -79,6 +79,6 @@ $api->post('/pets', PetsApiController::class . '@store')->name('pets.store');
 $api->delete('/pets/{id}', PetsApiController::class . '@destroy')->name('pets.destroy');
 ```
 
-> :exclamation: Swagger supports more than one tag per operation, but this package uses **only first** and uses it not only for routes block description, but as suggested resource name, so, please, place tags in such manner, where most first tag reflects handled by route resources
+> :exclamation: Swagger supports more than one tag per operation, but this package uses **only first** and uses it not only for routes block description, but as suggested resource name, so, please, place tags in such manner, where most first tag reflects handled by route resource:
 >
 > For example routes ***'/users'***, ***'/users/{id}'***, ***'/users/{id}/orders'*** should be tagged with **Users** as a first tag
