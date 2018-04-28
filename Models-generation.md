@@ -23,16 +23,12 @@ $ php artisan vendor:publish --tag=reliese-models
 ```
 Configuration is well documented and we'll do not spend time to explain each parameter, but here is basic configuration keys that we need to change:
 ``` php
-        ...
-        // Parent class for generated models
-        'parent' => \Illuminate\Database\Eloquent\Model::class,
-        ...
-        // Generate model methods with camelCased names
-        'snake_attributes' => false,
-        ...
-        // Generate constants with attribute names
-        'with_property_constants' => true,
-        ...
+    // Parent class for generated models
+    'parent' => \Illuminate\Database\Eloquent\Model::class,
+    // Generate model methods with camelCased names
+    'snake_attributes' => false,
+    // Generate constants with attribute names
+    'with_property_constants' => true,
 ```
 
 > See [constants advantages](constants-with-attribute-names-advantages) with explanation why we ~~should~~ can use constants with attribute names
