@@ -3,13 +3,18 @@ We have models and now we can start manipulating them. We need to define [routes
 
 ```php
 // Dingo API router way:
-$api->get('/users', UsersApiController::class . '@index')->name('users.index');
+$api->get('/users/{id}', UsersApiController::class . '@show')->name('users.show');
 
 // Api Resource Registrar[1] way:
-$registrar->get('/users', UsersApiController::class, 'index', 'users.index');
+$registrar->get('/users/{id}', UsersApiController::class, 'show', 'users.show');
+
+// Api Resource Registrar with models binding[2] way:
+$registrar->get('/users/{model}', UsersApiController::class, 'show', 'users.show', ['model' => User::class]);
 ```
 
 > [1] - [ApiResourceRegistrar](https://github.com/Saritasa/php-laravel-controllers/blob/master/src/Api/ApiResourceRegistrar.php) from [Saritasa/php-laravel-controllers](https://github.com/Saritasa/php-laravel-controllers) package
+>
+> [2] - Extended with model binding ApiResourceRegistrar from package that now in development but will be available soon
 
 We can define API routes with not existing controllers and methods and them create it or we can firstly create controllers and then write API routes and point to it's methods.
 
