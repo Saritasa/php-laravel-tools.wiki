@@ -30,4 +30,4 @@ and all routes will be declared with suggested controllers, actions and route na
 
 ## Next step
 
-How it's works and how to [[configure routes generation  >>>|Api-routes-configuration]]
+How it's works and how to [[configure routes generation  >>>|API-routes-configuration]]
