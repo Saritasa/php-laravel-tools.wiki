@@ -1,4 +1,4 @@
-# Laravel-tool scaffold package
+# Laravel application scaffold package
 > **"Machines should work, people should think"**, -
 > [IBM Pollyanna Principle](https://www.youtube.com/watch?v=PyBNR8ThrNQ)
 
