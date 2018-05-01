@@ -14,7 +14,7 @@ $userModel->fill($userDto->toArray())
 To generate new DTO for model just run Artisan console command:
 
 ```bash
-$ php  artisan make:dto ModelName DtoName
+$ php artisan make:dto ModelName DtoName
 ```
 
 This command allows to generate DTO class with properties based on model's attributes.
