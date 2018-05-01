@@ -154,3 +154,9 @@ class BidRequest extends FormRequest
 }
 
 ```
+
+***
+
+## Next step
+
+Request can have attributes and to simplify passing this attributes from one application layer o another [[we can use DTO >>>|DTO]]
