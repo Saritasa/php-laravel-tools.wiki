@@ -91,6 +91,8 @@ If operation tag is empty, then first part of operation path will be taken, plur
 
 '_/**orders**/{id}_' path guessed as _**Orders**_ resource and as _**Orders**ApiController_
 
+> :information_source: See [[API Controllers configuration||API-Controllers#configuring-generation]] section for how to change controller name suffix
+
 ## Action name guessing
 
 Again, just like with controllers, if action name in **known routes** for route path is defined, then it will be used, or it will be guessed.
