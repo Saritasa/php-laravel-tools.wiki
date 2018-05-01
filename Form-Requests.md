@@ -34,6 +34,8 @@ and can be formatted as follows:
 + Simple string: **'role_id'**
 + Model attribute constant name: **User::ROLE_ID**
 
+> :information_source: See [[constants advantages|Advantages-of-constants-with-attribute-names]] with explanation why we ~~should~~ can use constants with attribute names
+
 ## Validation rules dictionaries
 
 There are two validation rule dictionary that can be configured in `rules.dictionary` config:
