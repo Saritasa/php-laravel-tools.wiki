@@ -1,24 +1,47 @@
-### artisan make:form_request ModelName FormRequestName
-Allows to generate FormRequest class with rules based on model's attributes.
+## Form Request
+
+For request is user API request that can validate model details before they comes to Controller.
+
+Generated FormRequest for model will contain same attributes as model has. This attributes will be validated  with basic validation rules that we can get from database table structure, such as type, max length and foreign key constraints:
+
+```php
+'user_id' => 'required|exists:users,id|integer',
+'status_id' => 'nullable|exists:bid_statuses,id|integer',
+'proposed_start_date' => 'required|date',
+'days_count' => 'required|integer',
+'proposal_attachment' => 'nullable|string|max:255',
+```
+
+## Generation
+
+Just type following artisan command:
+
+```bash
+$ php artisan make:form_request ModelName FormRequestName
+```
+
+It allows to generate FormRequest class with rules based on model's attributes.
 
 There are two generated sets:
 + Properties docblock with type, name and description (from column comment)
 + Form request rules
 
-## Form request builder
-Allows to build form request for model create or update request
-### Form request attributes names
+## Form request attributes names
+
 Attributes names format is configurable via `models.suggest_attribute_names_constants` config
 and can be formatted as follows:
+
 + Simple string: **'role_id'**
 + Model attribute constant name: **User::ROLE_ID**
 
-### Validation rules dictionaries
+## Validation rules dictionaries
+
 There are two validation rule dictionary that can be configured in `rules.dictionary` config:
+
 + **StringValidationRulesDictionary** that builds string rules: 'required|integer'
 + **FluentValidationRulesDictionary** that builds object rules: Rule::required()->int()
 
-### Generated Form Request example
+## Examples
 'String' example, where attributes names and rules is a just string:
 ```php
 <?php
