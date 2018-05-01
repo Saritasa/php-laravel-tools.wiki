@@ -18,6 +18,6 @@ General configuration keys of controllers generation is:
 + `namespace` - which namespace should be used
 + `parent` - what is the parent class of generated API controllers
 + `template_file_name` - which template file should be used for controllers
-+ `name_suffix` - name suffix that is used to generate controller name
++ `name_suffix` - name suffix that is used to [[guess controller name|Route-implementation-suggestion#controller-name-guessing]]
 
 Most of this configs already filled by default values and not need to change them manually.
