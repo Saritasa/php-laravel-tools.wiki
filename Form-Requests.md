@@ -26,7 +26,7 @@ There are two generated sets:
 
 ## Form request attributes names
 
-Attributes names format is configurable via `models.suggest_attribute_names_constants` config
+Attributes names format is configurable via `models.suggest_attribute_names_constants` config (:gear:)
 and can be formatted as follows:
 
 + Simple string: **'role_id'**
@@ -36,7 +36,7 @@ and can be formatted as follows:
 
 ## Validation rules dictionaries
 
-There are two validation rule dictionary that can be configured in `rules.dictionary` config:
+There are two validation rule dictionary that can be configured in `rules.dictionary` (:gear:) config:
 
 + **StringValidationRulesDictionary** that builds string rules: 'required|integer'
 + **FluentValidationRulesDictionary** that builds object rules: Rule::required()->int()
