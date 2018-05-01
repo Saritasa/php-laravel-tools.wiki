@@ -13,5 +13,4 @@
 
 ### Misc:
 
-* **[[About|About]]**
 * **[[Constants advantages|Advantages-of-constants-with-attribute-names]]**
