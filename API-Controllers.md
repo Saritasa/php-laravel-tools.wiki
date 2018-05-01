@@ -1,3 +1,5 @@
+> :warning: If controller class that should be generated already exists, than this class will not be generated. 
+
 As we can guess controllers and actions names for API routes, we can scaffold guessed controllers as well, only what we need is to run console command:
 
 ```bash
@@ -25,8 +27,6 @@ Most of this configs already filled by default values and not need to change the
 ## Controller file
 
 Controller file will be generated in `path` directory with given `namespace` and guessed controller name.
-
-> :warning: If controller class that should be generated already exists then generation of this new controller class will be skipped.
 
 ## Controller methods
 
