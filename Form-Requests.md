@@ -39,7 +39,7 @@ and can be formatted as follows:
 There are two validation rule dictionary that can be configured in `rules.dictionary` (:gear:) config:
 
 + **StringValidationRulesDictionary** that builds string rules: 'required|integer'
-+ **FluentValidationRulesDictionary** that builds object rules: Rule::required()->int()
++ [**FluentValidationRulesDictionary**](https://github.com/Saritasa/php-laravel-fluent-validation) that builds object rules: Rule::required()->int()
 
 ## Examples
 'String' example, where attributes names and rules is a just string:
