@@ -1,6 +1,4 @@
-## Form Request
-
-For request is user API request that can validate model details before they comes to Controller.
+Form request is user's API request that can validate attributes details before they comes to Controller.
 
 Generated FormRequest for model will contain same attributes as model has. This attributes will be validated  with basic validation rules that we can get from database table structure, such as type, max length and foreign key constraints:
 
