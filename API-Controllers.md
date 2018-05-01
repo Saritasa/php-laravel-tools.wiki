@@ -36,3 +36,21 @@ Generated method will be generated with same parameters and types as in swagger 
 
 > :warning: If parent controller class has same method name then in generated controller this method will be skipped regardless of method parameters (compatible or not). 
 > It allows us to create some parent REST controller class with common CRUD methods and extend it with our resources controllers with minimum changes.
+
+## Route bindings
+
+As Laravel has [route model bindings](https://laravel.com/docs/5.6/routing#route-model-binding) feature, this package can also guess model bindings usage. It is possible with the following configuration (:gear:):
+
+```php
+'swagger' => [
+    'path_parameters_substitutions' => [
+        'id' => [
+            'name' => 'model',
+            'type' => '{{resourceClass}}',
+            'description' => 'Related resource model',
+        ],
+    ],
+],
+```
+
+This configuration tells that in swagger specification **'id'** parameter in path (ex. _/users/{id}_) will be replaced with **'model'** parameter and type of this parameter will be replaced by resource class name
