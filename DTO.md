@@ -1,0 +1,321 @@
+### artisan make:dto ModelName DtoName
+Allows to generate DTO class with properties based on model's attributes.
+There are three generated sets:
++ Properties docblock with type, name and description (from column comment) for protected variables
++ DTO class properties with public or protected visibility
++ DTO constants with properties names
+
+### Generated DTO example
+
+General DTO (with public properties):
+
+```php
+<?php
+
+namespace App\Models\Dto;
+
+use Saritasa\Dto;
+
+/**
+ * GeneralCategoryData DTO.
+ */
+class GeneralCategoryData extends Dto
+{
+    const ID = 'id';
+    const NAME = 'name';
+    const ICON = 'icon';
+
+    /**
+     * .
+     *
+     * @var integer
+     */
+    public $id;
+
+    /**
+     * Category name: electrical, plumbing etc..
+     *
+     * @var string
+     */
+    public $name;
+
+    /**
+     * Category thumbnail.
+     *
+     * @var string|null
+     */
+    public $icon;
+}
+
+```
+
+Immutable DTO (with protected properties):
+
+```php
+<?php
+
+namespace App\Models\Dto;
+
+use Saritasa\Dto;
+
+/**
+ * ImmutableCategoryData DTO.
+ *
+ * @property-read integer $id
+ * @property-read string $name Category name: electrical, plumbing etc.
+ * @property-read string|null $icon Category thumbnail
+ */
+class ImmutableCategoryData extends Dto
+{
+    const ID = 'id';
+    const NAME = 'name';
+    const ICON = 'icon';
+
+    /**
+     * .
+     *
+     * @var integer
+     */
+    protected $id;
+
+    /**
+     * Category name: electrical, plumbing etc..
+     *
+     * @var string
+     */
+    protected $name;
+
+    /**
+     * Category thumbnail.
+     *
+     * @var string|null
+     */
+    protected $icon;
+}
+
+```
+
+Strict-typed DTO (with typehinted getters and setters and protected properties as a result):
+
+```php
+<?php
+
+namespace App\Models\Dto;
+
+use Saritasa\Dto;
+
+/**
+ * StrictTypedCategoryData DTO.
+ *
+ * @property integer $id
+ * @property string $name Category name: electrical, plumbing etc.
+ * @property string|null $icon Category thumbnail
+ */
+class StrictTypedCategoryData extends Dto
+{
+    const ID = 'id';
+    const NAME = 'name';
+    const ICON = 'icon';
+
+    /**
+     * .
+     *
+     * @var integer
+     */
+    protected $id;
+
+    /**
+     * Category name: electrical, plumbing etc..
+     *
+     * @var string
+     */
+    protected $name;
+
+    /**
+     * Category thumbnail.
+     *
+     * @var string|null
+     */
+    protected $icon;
+
+    /**
+     * Get id attribute value.
+     *
+     * @return integer
+     */
+    public function getId(): int
+    {
+        return $this->id;
+    }
+
+    /**
+     * Get name attribute value.
+     *
+     * @return string
+     */
+    public function getName(): string
+    {
+        return $this->name;
+    }
+
+    /**
+     * Get icon attribute value.
+     *
+     * @return string|null
+     */
+    public function getIcon(): ?string
+    {
+        return $this->icon;
+    }
+
+    /**
+     * Set id attribute value.
+     *
+     * @param integer $id New attribute value
+     *
+     * @return void
+     */
+    public function setId(int $id): void
+    {
+        $this->id = $id;
+    }
+
+    /**
+     * Set name attribute value.
+     *
+     * @param string $name New attribute value
+     *
+     * @return void
+     */
+    public function setName(string $name): void
+    {
+        $this->name = $name;
+    }
+
+    /**
+     * Set icon attribute value.
+     *
+     * @param string|null $icon New attribute value
+     *
+     * @return void
+     */
+    public function setIcon(?string $icon): void
+    {
+        $this->icon = $icon;
+    }
+}
+
+
+```
+
+Immutable strict typed DTO (typehinted getters and setters and as a result protected properties. Setters are also protected):
+
+```php
+<?php
+
+namespace App\Models\Dto;
+
+use Saritasa\Dto;
+
+/**
+ * StrictTypedImmutableCategoryData DTO.
+ *
+ * @property-read integer $id
+ * @property-read string $name Category name: electrical, plumbing etc.
+ * @property-read string|null $icon Category thumbnail
+ */
+class StrictTypedImmutableCategoryData extends Dto
+{
+    const ID = 'id';
+    const NAME = 'name';
+    const ICON = 'icon';
+
+    /**
+     * .
+     *
+     * @var integer
+     */
+    protected $id;
+
+    /**
+     * Category name: electrical, plumbing etc..
+     *
+     * @var string
+     */
+    protected $name;
+
+    /**
+     * Category thumbnail.
+     *
+     * @var string|null
+     */
+    protected $icon;
+
+    /**
+     * Get id attribute value.
+     *
+     * @return integer
+     */
+    public function getId(): int
+    {
+        return $this->id;
+    }
+
+    /**
+     * Get name attribute value.
+     *
+     * @return string
+     */
+    public function getName(): string
+    {
+        return $this->name;
+    }
+
+    /**
+     * Get icon attribute value.
+     *
+     * @return string|null
+     */
+    public function getIcon(): ?string
+    {
+        return $this->icon;
+    }
+
+    /**
+     * Set id attribute value.
+     *
+     * @param integer $id New attribute value
+     *
+     * @return void
+     */
+    protected function setId(int $id): void
+    {
+        $this->id = $id;
+    }
+
+    /**
+     * Set name attribute value.
+     *
+     * @param string $name New attribute value
+     *
+     * @return void
+     */
+    protected function setName(string $name): void
+    {
+        $this->name = $name;
+    }
+
+    /**
+     * Set icon attribute value.
+     *
+     * @param string|null $icon New attribute value
+     *
+     * @return void
+     */
+    protected function setIcon(?string $icon): void
+    {
+        $this->icon = $icon;
+    }
+}
+
+```
