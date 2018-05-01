@@ -1,11 +1,30 @@
-### artisan make:dto ModelName DtoName
-Allows to generate DTO class with properties based on model's attributes.
+## Model-based DTO class
+
+[DTO](https://en.wikipedia.org/wiki/Data_transfer_object) is an object created to transfer model details between application layers. For example from Form Request to business-logic layer via Controller. Generated DTO for each model will extend [DTO class](https://github.com/Saritasa/php-common#dto) from Saritasa's package.
+
+Generated DTO class will contain same attributes as model has, so, when you receives some DTO object, you can easy access DTO attribute or event fill your model data from DTO:
+
+```php
+$userDto->first_name;
+$userModel->fill($userDto->toArray())
+```
+
+## Generating
+
+To generate new DTO for model just run Artisan console command:
+
+```bash
+$ php  artisan make:dto ModelName DtoName
+```
+
+This command allows to generate DTO class with properties based on model's attributes.
+
 There are three generated sets:
 + Properties docblock with type, name and description (from column comment) for protected variables
 + DTO class properties with public or protected visibility
 + DTO constants with properties names
 
-### Generated DTO example
+## Examples
 
 General DTO (with public properties):
 
