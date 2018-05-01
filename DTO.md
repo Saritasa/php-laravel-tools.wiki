@@ -17,6 +17,16 @@ To generate new DTO for model just run Artisan console command:
 $ php artisan make:dto ModelName DtoName
 ```
 
+This command accepts few parameters:
+
++ `ModelName` - the name of the model that should be used as a prototype (required)
++ `DtoName` - the name of DTO class that should be generated (optional)
++ `--I|immutable` - should new DTO be immutable or not. Config value used when not passed
++ `--S|strict` - should new DTO be strict typed or not. Config value used when not passed
++ `--C|constants` - need add constants with attributes names or not. Config value used when not passed
+
+> :information_source: See [[constants advantages|Advantages-of-constants-with-attribute-names]] with explanation why we ~~should~~ can use constants with attribute names
+
 This command allows to generate DTO class with properties based on model's attributes.
 
 There are three generated sets:
