@@ -8,4 +8,4 @@ and all guessed controllers will be generated.
 
 ## Configuring generation
 
-API controllers generated according to same Swagger specification file that is used for API routes generation
+API controllers generated according to [[same Swagger specification|API-routes-configuration#basic-configuration]] file that is used for API routes generation
