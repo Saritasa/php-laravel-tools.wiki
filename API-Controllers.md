@@ -4,4 +4,8 @@ As we can guess controllers and actions names for API routes, we can scaffold gu
 $ php artisan make:api_controllers
 ```
 
-and all guessed controllers will be generated
+and all guessed controllers will be generated.
+
+## Configuring generation
+
+API controllers generated according to same Swagger specification file that is used for API routes generation
