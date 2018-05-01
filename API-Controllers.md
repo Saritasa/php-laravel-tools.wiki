@@ -54,3 +54,9 @@ As Laravel has [route model bindings](https://laravel.com/docs/5.6/routing#route
 ```
 
 This configuration tells that in swagger specification **'id'** parameter in path (ex. _/users/{id}_) will be replaced with **'model'** parameter and type of this parameter will be replaced by [[guessed resource class name|Route-implementation-suggestion#controller-name-guessing]]
+
+***
+
+## Next step
+
+Now, when we have all we need to accept user requests, we can start [[validate user input with Form Requests >>>|Form-Requests]]
